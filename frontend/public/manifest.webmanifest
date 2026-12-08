@@ -1,0 +1,9 @@
+{
+  "name": "PulseGrid — Community Blood Donor Registry",
+  "short_name": "PulseGrid",
+  "description": "Localized, privacy-first community blood donor registry and emergency dispatch system.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#b91c1c"
+}
